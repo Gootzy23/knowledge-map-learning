@@ -1,0 +1,91 @@
+PROJECT_PATH is set to: /home/guz/NPU/verilog/rtl
+Compiling with VCS...
+vcs -full64 -sverilog -timescale=1ns/1ps +v2k -debug_access+all -lca -kdb +lint=TFIPC-L +warn=noUFTMD +incdir+/home/guz/NPU/verilog/rtl/data -P /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/novas.tab /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/pli.a ../../design/wrgen_req_merge.sv ./tb_wrgen_req_merge.sv -o simv
+                         Chronologic VCS (TM)
+       Version V-2023.12-SP2_Full64 -- Tue Jul 21 04:32:26 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+
+Warning-[LCA_FEATURES_ENABLED] Usage warning
+  LCA features enabled by '-lca' argument on the command line.  For more 
+  information regarding list of LCA features please refer to Chapter "LCA 
+  features" in the VCS Release Notes
+
+Parsing design file '../../design/wrgen_req_merge.sv'
+Parsing design file './tb_wrgen_req_merge.sv'
+Top Level Modules:
+       tb_wrgen_req_merge
+TimeScale is 1 ns / 1 ps
+Starting vcs inline pass...
+
+1 module and 0 UDP read.
+	However, due to incremental compilation, no re-compilation is necessary.
+make[1]: Entering directory '/home/guz/NPU/verilog/rtl/test/merge/csrc'
+make[1]: Leaving directory '/home/guz/NPU/verilog/rtl/test/merge/csrc'
+make[1]: Entering directory '/home/guz/NPU/verilog/rtl/test/merge/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib -L/home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _123040_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/pli.a    -lvcsnew -lsimprofile -luclinative /home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib/vcs_save_restore_new.o /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/pli.a -ldl -lm  -lc -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory '/home/guz/NPU/verilog/rtl/test/merge/csrc'
+CPU time: .167 seconds to compile + .128 seconds to elab + .145 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+Compilation complete!
+Running simulation...
+./simv +vcs+flush+all +fsdbfile+tb_wrgen_req_merge.fsdb +PROJECT_PATH=/home/guz/NPU/verilog/rtl | tee sim.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2_Full64; Runtime version V-2023.12-SP2_Full64;  Jul 21 04:32 2026
+Starting Test...
+Match at time                45000: Addr=0528d7780
+Match at time                65000: Addr=3682aa480
+Match at time                85000: Addr=1ea9e6140
+Match at time               105000: Addr=3b458bd40
+Match at time               125000: Addr=2982969c0
+Match at time               145000: Addr=17cc56980
+Match at time               165000: Addr=21db59200
+Match at time               185000: Addr=0e46c9540
+Match at time               205000: Addr=2199b8fc0
+Match at time               225000: Addr=060429c00
+Match at time               245000: Addr=360833a00
+Match at time               265000: Addr=33ed0ef00
+Match at time               285000: Addr=324f0a100
+Match at time               305000: Addr=09aa6fc40
+Match at time               325000: Addr=26ed4ca40
+Match at time               345000: Addr=1eaa3c4c0
+Match at time               365000: Addr=34fd33ec0
+Match at time               385000: Addr=1b1b8d480
+Match at time               405000: Addr=3058a4300
+Match at time               425000: Addr=19f5cb680
+Match at time               445000: Addr=1cce471c0
+Match at time               465000: Addr=063da02c0
+Match at time               485000: Addr=071686740
+Match at time               505000: Addr=3869518c0
+Match at time               525000: Addr=26ac6ab40
+Match at time               545000: Addr=2107ee980
+Match at time               565000: Addr=1353ff000
+Test Done
+$finish called from file "./tb_wrgen_req_merge.sv", line 130.
+$finish at simulation time               775000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 775000 ps
+CPU Time:      0.090 seconds;       Data structure size:   0.0Mb
+Tue Jul 21 04:32:27 2026
+Simulation complete!

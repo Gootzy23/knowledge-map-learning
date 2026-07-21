@@ -1,0 +1,20 @@
+# macOS metadata
+.DS_Store
+._*
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated Verilog/HLS simulation artifacts
+verilog/hls/build_verify/
+verilog/rtl/test/*/csrc/
+verilog/rtl/test/*/simv
+verilog/rtl/test/*/simv.daidir/
+verilog/rtl/test/*/sim.log
+verilog/rtl/test/*/ucli.key
+verilog/rtl/test/*/verdi_config_file
+*.vcd
+*.vpd
+DVEfiles/

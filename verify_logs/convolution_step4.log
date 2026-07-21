@@ -1,0 +1,26 @@
+{'batch': 2, 'in_height': 91, 'in_width': 33, 'out_height': 91, 'out_width': 18, 'in_channel': 67, 'out_channel': 48, 'kernel_h': 3, 'kernel_w': 6, 'stride_h': 1, 'stride_w': 1, 'pad_h': 1, 'pad_w': 0, 'dilation_h': 1, 'dilation_w': 3, 'CO_L1': 40, 'H_L1': 46, 'W_L1': 10, 'CI_L1': 39, 'CO_L0': 12, 'H_L0': 19, 'W_L0': 2, 'CI1_L0': 7}
+pass
+{'batch': 2, 'in_height': 80, 'in_width': 62, 'out_height': 26, 'out_width': 8, 'in_channel': 58, 'out_channel': 92, 'kernel_h': 2, 'kernel_w': 6, 'stride_h': 3, 'stride_w': 6, 'pad_h': 1, 'pad_w': 0, 'dilation_h': 5, 'dilation_w': 3, 'CO_L1': 44, 'H_L1': 14, 'W_L1': 5, 'CI_L1': 2, 'CO_L0': 44, 'H_L0': 13, 'W_L0': 2, 'CI1_L0': 1}
+pass
+{'batch': 2, 'in_height': 93, 'in_width': 20, 'out_height': 43, 'out_width': 6, 'in_channel': 81, 'out_channel': 25, 'kernel_h': 5, 'kernel_w': 5, 'stride_h': 2, 'stride_w': 1, 'pad_h': 2, 'pad_w': 3, 'dilation_h': 3, 'dilation_w': 5, 'CO_L1': 8, 'H_L1': 19, 'W_L1': 3, 'CI_L1': 8, 'CO_L0': 4, 'H_L0': 3, 'W_L0': 2, 'CI1_L0': 1}
+pass
+{'batch': 2, 'in_height': 41, 'in_width': 95, 'out_height': 10, 'out_width': 15, 'in_channel': 55, 'out_channel': 35, 'kernel_h': 2, 'kernel_w': 6, 'stride_h': 4, 'stride_w': 6, 'pad_h': 1, 'pad_w': 5, 'dilation_h': 3, 'dilation_w': 3, 'CO_L1': 28, 'H_L1': 4, 'W_L1': 6, 'CI_L1': 30, 'CO_L0': 20, 'H_L0': 3, 'W_L0': 2, 'CI1_L0': 6}
+pass
+{'batch': 2, 'in_height': 25, 'in_width': 41, 'out_height': 4, 'out_width': 12, 'in_channel': 74, 'out_channel': 9, 'kernel_h': 5, 'kernel_w': 4, 'stride_h': 6, 'stride_w': 3, 'pad_h': 1, 'pad_w': 3, 'dilation_h': 1, 'dilation_w': 4, 'CO_L1': 4, 'H_L1': 2, 'W_L1': 5, 'CI_L1': 14, 'CO_L0': 4, 'H_L0': 1, 'W_L0': 3, 'CI1_L0': 3}
+pass
+{'batch': 3, 'in_height': 63, 'in_width': 50, 'out_height': 32, 'out_width': 8, 'in_channel': 92, 'out_channel': 65, 'kernel_h': 2, 'kernel_w': 2, 'stride_h': 2, 'stride_w': 6, 'pad_h': 1, 'pad_w': 0, 'dilation_h': 2, 'dilation_w': 6, 'CO_L1': 48, 'H_L1': 4, 'W_L1': 2, 'CI_L1': 2, 'CO_L0': 40, 'H_L0': 3, 'W_L0': 1, 'CI1_L0': 1}
+pass
+{'batch': 2, 'in_height': 48, 'in_width': 84, 'out_height': 42, 'out_width': 81, 'in_channel': 28, 'out_channel': 80, 'kernel_h': 5, 'kernel_w': 2, 'stride_h': 1, 'stride_w': 1, 'pad_h': 3, 'pad_w': 1, 'dilation_h': 3, 'dilation_w': 5, 'CO_L1': 64, 'H_L1': 8, 'W_L1': 3, 'CI_L1': 26, 'CO_L0': 44, 'H_L0': 4, 'W_L0': 1, 'CI1_L0': 4}
+pass
+{'batch': 3, 'in_height': 52, 'in_width': 29, 'out_height': 15, 'out_width': 6, 'in_channel': 94, 'out_channel': 22, 'kernel_h': 6, 'kernel_w': 1, 'stride_h': 2, 'stride_w': 5, 'pad_h': 4, 'pad_w': 0, 'dilation_h': 6, 'dilation_w': 3, 'CO_L1': 8, 'H_L1': 14, 'W_L1': 3, 'CI_L1': 74, 'CO_L0': 4, 'H_L0': 3, 'W_L0': 2, 'CI1_L0': 8}
+pass
+{'batch': 2, 'in_height': 39, 'in_width': 73, 'out_height': 18, 'out_width': 13, 'in_channel': 37, 'out_channel': 39, 'kernel_h': 6, 'kernel_w': 5, 'stride_h': 2, 'stride_w': 5, 'pad_h': 1, 'pad_w': 0, 'dilation_h': 1, 'dilation_w': 2, 'CO_L1': 24, 'H_L1': 13, 'W_L1': 12, 'CI_L1': 25, 'CO_L0': 20, 'H_L0': 3, 'W_L0': 7, 'CI1_L0': 5}
+pass
+{'batch': 2, 'in_height': 63, 'in_width': 29, 'out_height': 11, 'out_width': 5, 'in_channel': 3, 'out_channel': 29, 'kernel_h': 6, 'kernel_w': 2, 'stride_h': 6, 'stride_w': 6, 'pad_h': 2, 'pad_w': 1, 'dilation_h': 1, 'dilation_w': 4, 'CO_L1': 4, 'H_L1': 2, 'W_L1': 2, 'CI_L1': 2, 'CO_L0': 4, 'H_L0': 1, 'W_L0': 1, 'CI1_L0': 1}
+pass
+{'batch': 3, 'in_height': 60, 'in_width': 16, 'out_height': 18, 'out_width': 4, 'in_channel': 28, 'out_channel': 80, 'kernel_h': 3, 'kernel_w': 2, 'stride_h': 3, 'stride_w': 4, 'pad_h': 2, 'pad_w': 0, 'dilation_h': 6, 'dilation_w': 3, 'CO_L1': 12, 'H_L1': 10, 'W_L1': 3, 'CI_L1': 10, 'CO_L0': 8, 'H_L0': 9, 'W_L0': 2, 'CI1_L0': 2}
+pass
+{'batch': 2, 'in_height': 80, 'in_width': 53, 'out_height': 16, 'out_width': 24, 'in_channel': 65, 'out_channel': 51, 'kernel_h': 2, 'kernel_w': 4, 'stride_h': 5, 'stride_w': 2, 'pad_h': 1, 'pad_w': 3, 'dilation_h': 2, 'dilation_w': 4, 'CO_L1': 24, 'H_L1': 14, 'W_L1': 15, 'CI_L1': 18, 'CO_L0': 12, 'H_L0': 12, 'W_L0': 1, 'CI1_L0': 1}
+pass
+{'batch': 3, 'in_height': 13, 'in_width': 27, 'out_height': 11, 'out_width': 9, 'in_channel': 34, 'out_channel': 24, 'kernel_h': 3, 'kernel_w': 4, 'stride_h': 1, 'stride_w': 2, 'pad_h': 2, 'pad_w': 3, 'dilation_h': 3, 'dilation_w': 5, 'CO_L1': 4, 'H_L1': 2, 'W_L1': 6, 'CI_L1': 15, 'CO_L0': 4, 'H_L0': 1, 'W_L0': 4, 'CI1_L0': 3}
+pass

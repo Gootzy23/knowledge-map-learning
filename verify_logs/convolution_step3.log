@@ -1,0 +1,18 @@
+{'in_height': 94, 'in_width': 14, 'out_height': 26, 'out_width': 4, 'in_channel': 66, 'out_channel': 92, 'kernel_h': 5, 'kernel_w': 1, 'stride_h': 3, 'stride_w': 4, 'pad_h': 0, 'pad_w': 0, 'dilation_h': 4, 'dilation_w': 4}
+pass
+{'in_height': 9, 'in_width': 31, 'out_height': 9, 'out_width': 5, 'in_channel': 61, 'out_channel': 46, 'kernel_h': 1, 'kernel_w': 3, 'stride_h': 1, 'stride_w': 6, 'pad_h': 0, 'pad_w': 0, 'dilation_h': 5, 'dilation_w': 2}
+pass
+{'in_height': 91, 'in_width': 9, 'out_height': 29, 'out_width': 7, 'in_channel': 62, 'out_channel': 78, 'kernel_h': 6, 'kernel_w': 3, 'stride_h': 3, 'stride_w': 1, 'pad_h': 0, 'pad_w': 2, 'dilation_h': 1, 'dilation_w': 3}
+pass
+{'in_height': 36, 'in_width': 16, 'out_height': 3, 'out_width': 1, 'in_channel': 78, 'out_channel': 16, 'kernel_h': 6, 'kernel_w': 5, 'stride_h': 4, 'stride_w': 4, 'pad_h': 2, 'pad_w': 3, 'dilation_h': 6, 'dilation_w': 5}
+pass
+{'in_height': 57, 'in_width': 88, 'out_height': 53, 'out_width': 26, 'in_channel': 44, 'out_channel': 91, 'kernel_h': 2, 'kernel_w': 4, 'stride_h': 1, 'stride_w': 3, 'pad_h': 1, 'pad_w': 0, 'dilation_h': 6, 'dilation_w': 4}
+pass
+{'in_height': 85, 'in_width': 28, 'out_height': 17, 'out_width': 9, 'in_channel': 18, 'out_channel': 57, 'kernel_h': 4, 'kernel_w': 2, 'stride_h': 5, 'stride_w': 3, 'pad_h': 2, 'pad_w': 1, 'dilation_h': 2, 'dilation_w': 3}
+pass
+{'in_height': 87, 'in_width': 91, 'out_height': 14, 'out_width': 17, 'in_channel': 38, 'out_channel': 42, 'kernel_h': 5, 'kernel_w': 5, 'stride_h': 5, 'stride_w': 5, 'pad_h': 0, 'pad_w': 0, 'dilation_h': 5, 'dilation_w': 2}
+pass
+{'in_height': 78, 'in_width': 27, 'out_height': 39, 'out_width': 7, 'in_channel': 70, 'out_channel': 13, 'kernel_h': 1, 'kernel_w': 2, 'stride_h': 2, 'stride_w': 4, 'pad_h': 0, 'pad_w': 0, 'dilation_h': 1, 'dilation_w': 1}
+pass
+{'in_height': 48, 'in_width': 71, 'out_height': 14, 'out_width': 32, 'in_channel': 68, 'out_channel': 69, 'kernel_h': 3, 'kernel_w': 3, 'stride_h': 3, 'stride_w': 2, 'pad_h': 1, 'pad_w': 1, 'dilation_h': 4, 'dilation_w': 5}
+pass

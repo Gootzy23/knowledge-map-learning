@@ -1,0 +1,288 @@
+PROJECT_PATH is set to: /home/guz/NPU/verilog/rtl
+Compiling with VCS using filelist...
+Using filelist: /home/guz/NPU/verilog/rtl/filelist.f
+vcs -full64 -sverilog -timescale=1ns/1ps +v2k -debug_access+all -lca -kdb +lint=TFIPC-L +warn=noUFTMD +incdir+/home/guz/NPU/verilog/rtl/data -P /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/novas.tab /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/pli.a -f /home/guz/NPU/verilog/rtl/filelist.f ./ut_add.sv -o simv
+                         Chronologic VCS (TM)
+       Version V-2023.12-SP2_Full64 -- Tue Jul 21 04:32:23 2026
+
+                    Copyright (c) 1991 - 2024 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+
+Warning-[LCA_FEATURES_ENABLED] Usage warning
+  LCA features enabled by '-lca' argument on the command line.  For more 
+  information regarding list of LCA features please refer to Chapter "LCA 
+  features" in the VCS Release Notes
+
+Parsing design file '/home/guz/NPU/verilog/rtl/design/add.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/delayline.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/conv_mac.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/deconv_mac.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/ram.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/rom.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/conv.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/deconv.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/maxpool_2x2.sv'
+Parsing design file '/home/guz/NPU/verilog/rtl/design/wrgen_req_merge.sv'
+Parsing design file './ut_add.sv'
+Top Level Modules:
+       delayline
+       conv_mac_array
+       mac_array
+       ram
+       rom
+       conv
+       deconv
+       maxpool_2x2
+       wrgen_req_merge
+       ut_add
+TimeScale is 1 ns / 1 ps
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/guz/NPU/verilog/rtl/design/conv_mac.sv, 85
+"mac_tail #(A_BIT, W_BIT, B_BIT) u_mac_tail( .clk (clk),  .rst_n (rst_n),  .en (en),  .dat_vld (dat_vld),  .clr (clr),  .x (x_vec[(P_ICH - 1)]),  .w (w_vec[(P_ICH - 1)]),  .cas_in (mac_cascade[(P_ICH - 1)]),  .acc (acc));"
+  The following 16-bit expression is connected to 32-bit port "cas_in" of 
+  module "mac_tail", instance "u_mac_tail".
+  Expression: mac_cascade[(P_ICH - 1)]
+  Instantiated module defined at: 
+  "/home/guz/NPU/verilog/rtl/design/conv_mac.sv", 15
+  Use +lint=PCWM for more details.
+
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/guz/NPU/verilog/rtl/design/conv_mac.sv, 72
+" mac_body #(A_BIT, W_BIT, B_BIT) gen_mac_body[0].u_mac_body( .x (x_vec[0]),  .w (w_vec[0]),  .cas_in (mac_cascade[0]),  .cas_out (mac_cascade[(0 + 1)]));"
+  The following 16-bit expression is connected to 32-bit port "cas_in" of 
+  module "mac_body", instance "gen_mac_body[0].u_mac_body".
+  Expression: mac_cascade[0]
+  Instantiated module defined at: 
+  "/home/guz/NPU/verilog/rtl/design/conv_mac.sv", 1
+  Use +lint=PCWM for more details.
+
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/guz/NPU/verilog/rtl/design/conv_mac.sv, 72
+" mac_body #(A_BIT, W_BIT, B_BIT) gen_mac_body[0].u_mac_body( .x (x_vec[0]),  .w (w_vec[0]),  .cas_in (mac_cascade[0]),  .cas_out (mac_cascade[(0 + 1)]));"
+  The following 16-bit expression is connected to 32-bit port "cas_out" of 
+  module "mac_body", instance "gen_mac_body[0].u_mac_body".
+  Expression: mac_cascade[(0 + 1)]
+  Instantiated module defined at: 
+  "/home/guz/NPU/verilog/rtl/design/conv_mac.sv", 1
+  Use +lint=PCWM for more details.
+
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/guz/NPU/verilog/rtl/design/conv_mac.sv, 72
+" mac_body #(A_BIT, W_BIT, B_BIT) gen_mac_body[1].u_mac_body( .x (x_vec[1]),  .w (w_vec[1]),  .cas_in (mac_cascade[1]),  .cas_out (mac_cascade[(1 + 1)]));"
+  The following 16-bit expression is connected to 32-bit port "cas_in" of 
+  module "mac_body", instance "gen_mac_body[1].u_mac_body".
+  Expression: mac_cascade[1]
+  Instantiated module defined at: 
+  "/home/guz/NPU/verilog/rtl/design/conv_mac.sv", 1
+  Use +lint=PCWM for more details.
+
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/guz/NPU/verilog/rtl/design/conv_mac.sv, 72
+" mac_body #(A_BIT, W_BIT, B_BIT) gen_mac_body[1].u_mac_body( .x (x_vec[1]),  .w (w_vec[1]),  .cas_in (mac_cascade[1]),  .cas_out (mac_cascade[(1 + 1)]));"
+  The following 16-bit expression is connected to 32-bit port "cas_out" of 
+  module "mac_body", instance "gen_mac_body[1].u_mac_body".
+  Expression: mac_cascade[(1 + 1)]
+  Instantiated module defined at: 
+  "/home/guz/NPU/verilog/rtl/design/conv_mac.sv", 1
+  Use +lint=PCWM for more details.
+
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/guz/NPU/verilog/rtl/design/conv_mac.sv, 72
+" mac_body #(A_BIT, W_BIT, B_BIT) gen_mac_body[2].u_mac_body( .x (x_vec[2]),  .w (w_vec[2]),  .cas_in (mac_cascade[2]),  .cas_out (mac_cascade[(2 + 1)]));"
+  The following 16-bit expression is connected to 32-bit port "cas_in" of 
+  module "mac_body", instance "gen_mac_body[2].u_mac_body".
+  Expression: mac_cascade[2]
+  Instantiated module defined at: 
+  "/home/guz/NPU/verilog/rtl/design/conv_mac.sv", 1
+  Use +lint=PCWM for more details.
+
+
+Warning-[PCWM-W] Port connection width mismatch
+/home/guz/NPU/verilog/rtl/design/conv_mac.sv, 72
+" mac_body #(A_BIT, W_BIT, B_BIT) gen_mac_body[2].u_mac_body( .x (x_vec[2]),  .w (w_vec[2]),  .cas_in (mac_cascade[2]),  .cas_out (mac_cascade[(2 + 1)]));"
+  The following 16-bit expression is connected to 32-bit port "cas_out" of 
+  module "mac_body", instance "gen_mac_body[2].u_mac_body".
+  Expression: mac_cascade[(2 + 1)]
+  Instantiated module defined at: 
+  "/home/guz/NPU/verilog/rtl/design/conv_mac.sv", 1
+  Use +lint=PCWM for more details.
+
+Starting vcs inline pass...
+
+10 modules and 0 UDP read.
+	However, due to incremental compilation, no re-compilation is necessary.
+make[1]: Entering directory '/home/guz/NPU/verilog/rtl/test/add/csrc'
+make[1]: Leaving directory '/home/guz/NPU/verilog/rtl/test/add/csrc'
+make[1]: Entering directory '/home/guz/NPU/verilog/rtl/test/add/csrc'
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib -L/home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib  -Wl,-rpath-link=./  /usr/lib64/libnuma.so.1   objs/amcQw_d.o   _119861_archive_1.so _prev_archive_1.so   SIM_l.o      rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/pli.a    -lvcsnew -lsimprofile -luclinative /home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive        _vcs_pli_stub_.o   /home/yian/Synopsys/vcs/V-2023.12-SP2/linux64/lib/vcs_save_restore_new.o /home/yian/Synopsys/verdi/V-2023.12-SP2/share/PLI/VCS/LINUX64/pli.a -ldl -lm  -lc -lpthread -ldl 
+../simv up to date
+make[1]: Leaving directory '/home/guz/NPU/verilog/rtl/test/add/csrc'
+CPU time: .227 seconds to compile + .121 seconds to elab + .139 seconds to link
+Verdi KDB elaboration done and the database successfully generated: 0 error(s), 0 warning(s)
+Compilation complete!
+Running simulation...
+./simv +vcs+flush+all +fsdbfile+ut_add.fsdb +PROJECT_PATH=/home/guz/NPU/verilog/rtl | tee sim.log
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid re-execution or '-suppress=ASLR_DETECTED_INFO' to suppress this message.
+Chronologic VCS simulator copyright 1991-2023
+Contains Synopsys proprietary information.
+Compiler version V-2023.12-SP2_Full64; Runtime version V-2023.12-SP2_Full64;  Jul 21 04:32 2026
+
+Warning-[STASKW_CO1] Cannot open file
+  The file 'rom_init.mem' could not be opened. No such file or directory.
+  Please ensure that the file exists with proper permissions.
+
+
+Warning-[STASKW_RMCOF] Cannot open file
+/home/guz/NPU/verilog/rtl/design/rom.sv, 22
+  Cannot open file 'rom_init.mem' passed as argument to $readmem.
+  Please verify that the first argument to $readmem is a file that exists with
+  proper permissions.
+
+Reset released at time 95000
+Loaded 100 entries into in1_queue
+Loaded 100 entries into golden_queue
+Loaded 100 entries into in2_queue
+All inputs sent at time 3945000
+
+========================================
+Starting Output Verification
+========================================
+Output[0] correct: expected=3 (0x3), actual=3 (0x3)
+Output[1] correct: expected=12 (0xc), actual=12 (0xc)
+Output[2] correct: expected=8 (0x8), actual=8 (0x8)
+Output[3] correct: expected=9 (0x9), actual=9 (0x9)
+Output[4] correct: expected=2 (0x2), actual=2 (0x2)
+Output[5] correct: expected=15 (0xf), actual=15 (0xf)
+Output[6] correct: expected=0 (0x0), actual=0 (0x0)
+Output[7] correct: expected=14 (0xe), actual=14 (0xe)
+Output[8] correct: expected=8 (0x8), actual=8 (0x8)
+Output[9] correct: expected=11 (0xb), actual=11 (0xb)
+Output[10] correct: expected=3 (0x3), actual=3 (0x3)
+Output[11] correct: expected=6 (0x6), actual=6 (0x6)
+Output[12] correct: expected=6 (0x6), actual=6 (0x6)
+Output[13] correct: expected=8 (0x8), actual=8 (0x8)
+Output[14] correct: expected=4 (0x4), actual=4 (0x4)
+Output[15] correct: expected=7 (0x7), actual=7 (0x7)
+Output[16] correct: expected=6 (0x6), actual=6 (0x6)
+Output[17] correct: expected=8 (0x8), actual=8 (0x8)
+Output[18] correct: expected=14 (0xe), actual=14 (0xe)
+Output[19] correct: expected=5 (0x5), actual=5 (0x5)
+Output[20] correct: expected=7 (0x7), actual=7 (0x7)
+Output[21] correct: expected=5 (0x5), actual=5 (0x5)
+Output[22] correct: expected=10 (0xa), actual=10 (0xa)
+Output[23] correct: expected=14 (0xe), actual=14 (0xe)
+Output[24] correct: expected=0 (0x0), actual=0 (0x0)
+Output[25] correct: expected=8 (0x8), actual=8 (0x8)
+Output[26] correct: expected=7 (0x7), actual=7 (0x7)
+Output[27] correct: expected=8 (0x8), actual=8 (0x8)
+Output[28] correct: expected=5 (0x5), actual=5 (0x5)
+Output[29] correct: expected=10 (0xa), actual=10 (0xa)
+Output[30] correct: expected=3 (0x3), actual=3 (0x3)
+Output[31] correct: expected=5 (0x5), actual=5 (0x5)
+Output[32] correct: expected=11 (0xb), actual=11 (0xb)
+Output[33] correct: expected=7 (0x7), actual=7 (0x7)
+Output[34] correct: expected=8 (0x8), actual=8 (0x8)
+Output[35] correct: expected=10 (0xa), actual=10 (0xa)
+Output[36] correct: expected=10 (0xa), actual=10 (0xa)
+Output[37] correct: expected=14 (0xe), actual=14 (0xe)
+Output[38] correct: expected=12 (0xc), actual=12 (0xc)
+Output[39] correct: expected=2 (0x2), actual=2 (0x2)
+Output[40] correct: expected=4 (0x4), actual=4 (0x4)
+Output[41] correct: expected=7 (0x7), actual=7 (0x7)
+Output[42] correct: expected=12 (0xc), actual=12 (0xc)
+Output[43] correct: expected=11 (0xb), actual=11 (0xb)
+Output[44] correct: expected=0 (0x0), actual=0 (0x0)
+Output[45] correct: expected=7 (0x7), actual=7 (0x7)
+Output[46] correct: expected=8 (0x8), actual=8 (0x8)
+Output[47] correct: expected=2 (0x2), actual=2 (0x2)
+Output[48] correct: expected=10 (0xa), actual=10 (0xa)
+Output[49] correct: expected=8 (0x8), actual=8 (0x8)
+Output[50] correct: expected=9 (0x9), actual=9 (0x9)
+Output[51] correct: expected=0 (0x0), actual=0 (0x0)
+Output[52] correct: expected=5 (0x5), actual=5 (0x5)
+Output[53] correct: expected=4 (0x4), actual=4 (0x4)
+Output[54] correct: expected=8 (0x8), actual=8 (0x8)
+Output[55] correct: expected=7 (0x7), actual=7 (0x7)
+Output[56] correct: expected=5 (0x5), actual=5 (0x5)
+Output[57] correct: expected=4 (0x4), actual=4 (0x4)
+Output[58] correct: expected=14 (0xe), actual=14 (0xe)
+Output[59] correct: expected=1 (0x1), actual=1 (0x1)
+Output[60] correct: expected=7 (0x7), actual=7 (0x7)
+Output[61] correct: expected=1 (0x1), actual=1 (0x1)
+Output[62] correct: expected=9 (0x9), actual=9 (0x9)
+Output[63] correct: expected=12 (0xc), actual=12 (0xc)
+Output[64] correct: expected=6 (0x6), actual=6 (0x6)
+Output[65] correct: expected=2 (0x2), actual=2 (0x2)
+Output[66] correct: expected=1 (0x1), actual=1 (0x1)
+Output[67] correct: expected=2 (0x2), actual=2 (0x2)
+Output[68] correct: expected=5 (0x5), actual=5 (0x5)
+Output[69] correct: expected=6 (0x6), actual=6 (0x6)
+Output[70] correct: expected=7 (0x7), actual=7 (0x7)
+Output[71] correct: expected=11 (0xb), actual=11 (0xb)
+Output[72] correct: expected=14 (0xe), actual=14 (0xe)
+Output[73] correct: expected=13 (0xd), actual=13 (0xd)
+Output[74] correct: expected=5 (0x5), actual=5 (0x5)
+Output[75] correct: expected=15 (0xf), actual=15 (0xf)
+Output[76] correct: expected=12 (0xc), actual=12 (0xc)
+Output[77] correct: expected=0 (0x0), actual=0 (0x0)
+Output[78] correct: expected=1 (0x1), actual=1 (0x1)
+Output[79] correct: expected=10 (0xa), actual=10 (0xa)
+Output[80] correct: expected=8 (0x8), actual=8 (0x8)
+Output[81] correct: expected=3 (0x3), actual=3 (0x3)
+Output[82] correct: expected=12 (0xc), actual=12 (0xc)
+Output[83] correct: expected=1 (0x1), actual=1 (0x1)
+Output[84] correct: expected=10 (0xa), actual=10 (0xa)
+Output[85] correct: expected=7 (0x7), actual=7 (0x7)
+Output[86] correct: expected=14 (0xe), actual=14 (0xe)
+Output[87] correct: expected=12 (0xc), actual=12 (0xc)
+Output[88] correct: expected=10 (0xa), actual=10 (0xa)
+Output[89] correct: expected=3 (0x3), actual=3 (0x3)
+Output[90] correct: expected=6 (0x6), actual=6 (0x6)
+Output[91] correct: expected=14 (0xe), actual=14 (0xe)
+Output[92] correct: expected=9 (0x9), actual=9 (0x9)
+Output[93] correct: expected=12 (0xc), actual=12 (0xc)
+Output[94] correct: expected=12 (0xc), actual=12 (0xc)
+Output[95] correct: expected=6 (0x6), actual=6 (0x6)
+Output[96] correct: expected=6 (0x6), actual=6 (0x6)
+Output[97] correct: expected=15 (0xf), actual=15 (0xf)
+Output[98] correct: expected=14 (0xe), actual=14 (0xe)
+Output[99] correct: expected=1 (0x1), actual=1 (0x1)
+
+========================================
+Test Summary
+========================================
+Total outputs checked: 100
+Errors found: 0
+*** TEST PASSED ***
+========================================
+
+$finish called from file "./ut_add.sv", line 238.
+$finish at simulation time              5045000
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 5045000 ps
+CPU Time:      0.080 seconds;       Data structure size:   0.1Mb
+Tue Jul 21 04:32:23 2026
+Simulation complete!
