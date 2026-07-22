@@ -1,53 +1,39 @@
-module mac_array #(
+module deconv_mac_array #(
     parameter int unsigned P_ICH = 4,
+    parameter int unsigned P_OCH = 4,
     parameter int unsigned A_BIT = 8,
     parameter int unsigned W_BIT = 8,
     parameter int unsigned B_BIT = 32
 ) (
-    input  logic                    clk,
-    input  logic                    rst_n,
-    input  logic                    en,
-    input  logic                    dat_vld,
-    input  logic                    clr,
-    input  logic        [A_BIT-1:0] x_vec  [P_ICH],
-    input  logic signed [W_BIT-1:0] w_vec  [P_ICH],
-    output logic signed [B_BIT-1:0] acc
+    input  logic                              clk,
+    input  logic                              rst_n,
+    input  logic                              in_valid,
+    output logic                              in_ready,
+    input  logic                              in_first,
+    input  logic                              in_last,
+    input  logic [P_ICH*A_BIT-1:0]            x_data,
+    input  logic [P_OCH*P_ICH*W_BIT-1:0]      w_data,
+    output logic                              out_valid,
+    input  logic                              out_ready,
+    output logic [P_OCH*B_BIT-1:0]            out_data
 );
-    logic signed [B_BIT-1:0] mac_cascade[P_ICH+1];
-    assign mac_cascade[0] = '0;
-    generate
-        for (genvar i = 0; i < P_ICH - 1; i++) begin : gen_mac
-            logic signed [B_BIT-1:0] acc_r;
-            always_ff @(posedge clk or negedge rst_n) begin
-                if (!rst_n) begin
-                    acc_r <= '0;
-                end else if (en) begin
-                    if (dat_vld) begin
-                        acc_r <= ($signed(x_vec[i]) * w_vec[i]) - mac_cascade[i];
-                    end else if (clr) begin
-                        acc_r <= '0;
-                    end
-                end
-            end
-            assign mac_cascade[i+1] = acc_r;
-        end
-    endgenerate
-    logic signed [B_BIT-1:0] tail_acc_r;
-    always_ff @(posedge clk or negedge rst_n) begin
-        if (!rst_n) begin
-            tail_acc_r <= '0;
-        end else if (en) begin
-            if (dat_vld) begin
-                if (clr) begin
-                    tail_acc_r <= ($signed(x_vec[P_ICH-1]) * w_vec[P_ICH-1]) + mac_cascade[P_ICH-1];
-                end else begin
-                    tail_acc_r <= tail_acc_r + ($signed(x_vec[P_ICH-1]) * w_vec[P_ICH-1]) + mac_cascade[P_ICH-1];
-                end
-            end else if (clr) begin
-                tail_acc_r <= tail_acc_r;
-            end
-        end
-    end
-    assign mac_cascade[P_ICH] = tail_acc_r;
-    assign acc = mac_cascade[P_ICH];
+    conv_mac_array #(
+        .P_ICH(P_ICH),
+        .P_OCH(P_OCH),
+        .A_BIT(A_BIT),
+        .W_BIT(W_BIT),
+        .B_BIT(B_BIT)
+    ) u_mac (
+        .clk      (clk),
+        .rst_n    (rst_n),
+        .in_valid (in_valid),
+        .in_ready (in_ready),
+        .in_first (in_first),
+        .in_last  (in_last),
+        .x_data   (x_data),
+        .w_data   (w_data),
+        .out_valid(out_valid),
+        .out_ready(out_ready),
+        .out_data (out_data)
+    );
 endmodule

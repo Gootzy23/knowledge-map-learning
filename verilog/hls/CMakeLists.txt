@@ -2,7 +2,7 @@ cmake_minimum_required(VERSION 3.11)
 project(unet)
 set(CMAKE_CXX_STANDARD 14)
 include_directories(
-    ${PROJECT_SOURCE_DIR}/compat
+    /tools/Xilinx/2025.1/Vitis/include
     ${PROJECT_SOURCE_DIR}/include
 )
 include_directories(include)

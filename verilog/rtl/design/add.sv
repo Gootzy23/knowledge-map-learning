@@ -60,12 +60,20 @@ module add #(
                 in2_stored <= 1'b0;
             end
 
-            if (pair_fire) begin
-                pipe_data  <= calc_result;
-                pipe_valid <= 1'b1;
-            end else if (handshake_out) begin
-                pipe_valid <= 1'b0;
+            if (pipe_valid == 1'b1) begin
+                if (handshake_out) begin
+                    if (pair_fire)
+                        pipe_valid <= 1'b1;
+                    else
+                        pipe_valid <= 1'b0;
+                end
+            end else begin
+                if (pair_fire)
+                    pipe_valid <= 1'b1;
             end
+
+            if (pair_fire)
+                pipe_data <= calc_result;
         end
     end
     assign out_valid = pipe_valid;
